@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MálagaIA · Perfil</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="app-navbar text-white py-2">
+    <div class="container d-flex align-items-center gap-3">
+      <a href="index.html" class="navbar-brand text-white fw-bold mb-0">MálagaIA</a>
+      <nav class="nav me-auto">
+        <a class="nav-link text-white-50" href="inicio-usuario.html">Inicio</a>
+        <a class="nav-link text-white-50" href="descubrir.html">Descubrir</a>
+        <a class="nav-link text-white-50" href="planificar.html">Planificar</a>
+        <a class="nav-link text-white" href="perfil.html">Perfil</a>
+      </nav>
+      <a href="inicio-anonimo.html" class="btn btn-sm btn-outline-light">Salir</a>
+    </div>
+  </header>
+
+  <main class="container py-4">
+    <h1 class="h3 page-title mb-1">Mi perfil</h1>
+    <p class="text-secondary mb-4">Estilo de viaje, datos personales e historial. <span class="text-secondary">[UC-29 · UC-30 · UC-32 · UC-33]</span></p>
+
+    <div class="row g-4">
+      <!-- Estilo de viaje IA -->
+      <div class="col-lg-6">
+        <h2 class="h6">Estilo de viaje (perfil IA)</h2>
+        <ul class="list-group mb-3">
+          <li class="list-group-item d-flex justify-content-between"><span>Cultura</span><span class="text-secondary">78%</span></li>
+          <li class="list-group-item d-flex justify-content-between"><span>Arte</span><span class="text-secondary">71%</span></li>
+          <li class="list-group-item d-flex justify-content-between"><span>Gastronomía</span><span class="text-secondary">62%</span></li>
+          <li class="list-group-item d-flex justify-content-between"><span>Playa</span><span class="text-secondary">45%</span></li>
+          <li class="list-group-item d-flex justify-content-between"><span>Naturaleza</span><span class="text-secondary">30%</span></li>
+        </ul>
+        <p class="text-secondary small">Perfil generado por IA (API Gemini). Ritmo pausado · 80-120 €/día · Confianza 0,87.</p>
+        <a href="preferencias.html" class="btn btn-sm btn-outline-secondary">Editar preferencias</a>
+      </div>
+
+      <!-- Datos personales -->
+      <div class="col-lg-6">
+        <h2 class="h6">Datos personales</h2>
+        <ul class="list-group">
+          <li class="list-group-item d-flex justify-content-between"><span class="text-secondary">Nombre</span><span>María García López</span></li>
+          <li class="list-group-item d-flex justify-content-between"><span class="text-secondary">Nacionalidad</span><span>España</span></li>
+          <li class="list-group-item d-flex justify-content-between"><span class="text-secondary">Idiomas</span><span>ES · TR · EN</span></li>
+          <li class="list-group-item d-flex justify-content-between"><span class="text-secondary">Viaja con</span><span>En pareja</span></li>
+          <li class="list-group-item d-flex justify-content-between"><span class="text-secondary">Estancia típica</span><span>3-4 días</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Historial -->
+    <h2 class="h5 mt-5 mb-3">Mis planes y favoritos</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <h3 class="h6">Planes</h3>
+        <div class="list-group">
+          <a href="planificar.html" class="list-group-item list-group-item-action">Málaga 3 días · Jun 2026</a>
+          <a href="planificar.html" class="list-group-item list-group-item-action">Málaga Arte · Completado</a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <h3 class="h6">Favoritos</h3>
+        <div class="list-group">
+          <a href="detalle-alcazaba.html" class="list-group-item list-group-item-action">Alcazaba de Málaga</a>
+          <a href="playa-malagueta.html" class="list-group-item list-group-item-action">Playa La Malagueta</a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <h3 class="h6">Rutas guardadas</h3>
+        <div class="list-group">
+          <a href="ruta-caminito.html" class="list-group-item list-group-item-action">Caminito del Rey</a>
+          <a href="ruta-caminito.html" class="list-group-item list-group-item-action">Ruta Arte Centro</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="container py-4 mt-5 border-top text-center text-secondary small">© MálagaIA · TFM</footer>
+</body>
+</html>
