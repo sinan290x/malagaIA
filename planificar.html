@@ -12,101 +12,158 @@
 
   <header class="app-navbar text-white py-2">
     <div class="container d-flex align-items-center gap-3">
-      <a href="index.html" class="navbar-brand text-white fw-bold mb-0">MálagaIA</a>
+      <a href="inicio-usuario.html" class="navbar-brand text-white fw-bold mb-0">
+        <i class="fa-solid fa-location-dot me-1"></i>MálagaIA
+      </a>
       <nav class="nav me-auto">
-        <a class="nav-link text-white-50" href="inicio-usuario.html">Inicio</a>
-        <a class="nav-link text-white-50" href="descubrir.html">Descubrir</a>
-        <a class="nav-link text-white" href="planificar.html">Planificar</a>
-        <a class="nav-link text-white-50" href="perfil.html">Perfil</a>
+        <a class="nav-link text-white-50" href="inicio-usuario.html"><i class="fa-solid fa-house me-1"></i>Inicio</a>
+        <a class="nav-link text-white-50" href="descubrir.html"><i class="fa-solid fa-compass me-1"></i>Descubrir</a>
+        <a class="nav-link text-white" href="planificar.html"><i class="fa-solid fa-route me-1"></i>Planificar</a>
+        <a class="nav-link text-white-50" href="perfil.html"><i class="fa-solid fa-user me-1"></i>Perfil</a>
       </nav>
+      <span class="small text-white-50 d-none d-sm-inline me-2"><i class="fa-solid fa-language me-1"></i>ES · TR · EN · DE</span>
       <span class="small text-white-50 d-none d-sm-inline me-2">María G.</span>
-      <a href="inicio-anonimo.html" class="btn btn-sm btn-outline-light">Salir</a>
+      <a href="inicio-anonimo.html" class="btn btn-sm btn-outline-light"><i class="fa-solid fa-right-from-bracket me-1"></i>Salir</a>
     </div>
   </header>
 
   <main class="container py-4">
-    <h1 class="h3 page-title mb-1">Planificar mi viaje</h1>
+    <h1 class="h3 page-title mb-1"><i class="fa-solid fa-route me-2"></i>Planificar mi viaje</h1>
     <p class="text-secondary mb-4">Crea tu itinerario manualmente o deja que la IA lo genere. <span class="text-secondary">[UC-10 · UC-11 · UC-12]</span></p>
 
     <!-- Datos del viaje -->
-    <div class="row g-3 mb-4">
-      <div class="col-md-4">
-        <label class="form-label">Llegada</label>
-        <input type="date" class="form-control" value="2026-06-15">
-      </div>
-      <div class="col-md-4">
-        <label class="form-label">Salida</label>
-        <input type="date" class="form-control" value="2026-06-18">
-      </div>
-      <div class="col-md-4">
-        <label class="form-label">Viajeros</label>
-        <select class="form-select">
-          <option>1 persona</option>
-          <option selected>2 personas</option>
-          <option>Grupo</option>
-        </select>
+    <div class="card mb-4">
+      <div class="card-body">
+        <div class="row g-3">
+          <div class="col-md-4">
+            <label class="form-label"><i class="fa-solid fa-calendar-day me-1"></i>Llegada</label>
+            <input type="date" class="form-control" value="2026-06-15">
+          </div>
+          <div class="col-md-4">
+            <label class="form-label"><i class="fa-solid fa-calendar-day me-1"></i>Salida</label>
+            <input type="date" class="form-control" value="2026-06-18">
+          </div>
+          <div class="col-md-4">
+            <label class="form-label"><i class="fa-solid fa-user-group me-1"></i>Viajeros</label>
+            <select class="form-select">
+              <option>1 persona</option>
+              <option selected>2 personas</option>
+              <option>Grupo</option>
+            </select>
+          </div>
+        </div>
       </div>
     </div>
 
     <div class="row g-4">
       <!-- Modo manual -->
       <div class="col-lg-6">
-        <h2 class="h6">Modo manual</h2>
-        <p class="text-secondary small">Añade lugares desde el mapa o la lista.</p>
-        <div class="mock-map mb-3">Mapa interactivo de Málaga</div>
-        <div class="list-group">
-          <div class="list-group-item d-flex justify-content-between align-items-center">
-            <span>Alcazaba de Málaga <span class="text-secondary small">· 2 h · 3,50 €</span></span>
-            <button class="btn btn-sm btn-outline-secondary">Añadir</button>
-          </div>
-          <div class="list-group-item d-flex justify-content-between align-items-center">
-            <span>Museo Picasso <span class="text-secondary small">· 1,5 h · 12 €</span></span>
-            <button class="btn btn-sm btn-outline-secondary">Añadir</button>
-          </div>
-          <div class="list-group-item d-flex justify-content-between align-items-center">
-            <span>Teatro Romano <span class="text-secondary small">· 30 min · Gratis</span></span>
-            <button class="btn btn-sm btn-outline-secondary">Añadir</button>
+        <div class="card h-100">
+          <div class="card-body">
+            <h2 class="h6"><i class="fa-solid fa-map-location-dot me-2"></i>Modo manual</h2>
+            <p class="text-secondary small">Añade lugares desde el mapa o la lista.</p>
+            <div class="mock-map mb-3"><i class="fa-solid fa-map me-2"></i>Mapa interactivo de Málaga</div>
+            <div class="list-group">
+              <div class="list-group-item d-flex align-items-center gap-3">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Alcazaba_de_M%C3%A1laga_018.jpg?width=200" class="stop-thumb" alt="Alcazaba de Málaga">
+                <span class="me-auto">Alcazaba de Málaga <span class="text-secondary small d-block d-sm-inline">· 2 h · 3,50 €</span></span>
+                <button class="btn btn-sm btn-outline-secondary"><i class="fa-solid fa-plus"></i></button>
+              </div>
+              <div class="list-group-item d-flex align-items-center gap-3">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Patio_del_Museo_Picasso_M%C3%A1laga_(2018).jpg?width=200" class="stop-thumb" alt="Museo Picasso">
+                <span class="me-auto">Museo Picasso <span class="text-secondary small d-block d-sm-inline">· 1,5 h · 12 €</span></span>
+                <button class="btn btn-sm btn-outline-secondary"><i class="fa-solid fa-plus"></i></button>
+              </div>
+              <div class="list-group-item d-flex align-items-center gap-3">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A1laga_-_Teatro_Romano_y_Alcazaba_4.jpg?width=200" class="stop-thumb" alt="Teatro Romano">
+                <span class="me-auto">Teatro Romano <span class="text-secondary small d-block d-sm-inline">· 30 min · Gratis</span></span>
+                <button class="btn btn-sm btn-outline-secondary"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
           </div>
         </div>
       </div>
 
       <!-- Modo IA -->
       <div class="col-lg-6">
-        <h2 class="h6">Modo IA</h2>
-        <p class="text-secondary small">La IA (API Gemini) genera el itinerario según tu perfil.</p>
-        <label class="form-label">Describe tu viaje ideal</label>
-        <textarea class="form-control mb-3" rows="3" placeholder="Ej: museos por la mañana, comida local y tardes libres..."></textarea>
-        <div class="d-grid gap-2">
-          <button class="btn btn-primary" type="button">Generar plan completo con IA</button>
-          <button class="btn btn-outline-secondary" type="button">Completar mi selección con IA</button>
+        <div class="card h-100">
+          <div class="card-body">
+            <h2 class="h6"><span class="ai-hex me-2"><i class="fa-solid fa-wand-magic-sparkles"></i></span>Modo IA</h2>
+            <p class="text-secondary small">La IA (API Gemini) genera el itinerario según tu perfil.</p>
+            <label class="form-label">Describe tu viaje ideal</label>
+            <textarea class="form-control mb-3" rows="3" placeholder="Ej: museos por la mañana, comida local y tardes libres..."></textarea>
+            <div class="d-grid gap-2 mb-4">
+              <button class="btn btn-primary" type="button"><i class="fa-solid fa-wand-magic-sparkles me-1"></i>Generar plan completo con IA</button>
+              <button class="btn btn-outline-secondary" type="button"><i class="fa-solid fa-list-check me-1"></i>Completar mi selección con IA</button>
+            </div>
+
+            <h3 class="h6 mb-2"><i class="fa-solid fa-bookmark me-2"></i>Sitios agregados</h3>
+            <div class="list-group mb-2">
+              <div class="list-group-item d-flex align-items-center gap-2 flex-wrap">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Alcazaba_de_M%C3%A1laga_018.jpg?width=200" class="stop-thumb" alt="Alcazaba de Málaga">
+                <span class="me-auto">Alcazaba de Málaga</span>
+                <input type="date" class="form-control form-control-sm" style="max-width:135px;" value="2026-06-15">
+                <input type="time" class="form-control form-control-sm" style="max-width:100px;" value="09:30">
+                <button class="btn btn-sm btn-outline-secondary" type="button"><i class="fa-solid fa-xmark"></i></button>
+              </div>
+              <div class="list-group-item d-flex align-items-center gap-2 flex-wrap">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Patio_del_Museo_Picasso_M%C3%A1laga_(2018).jpg?width=200" class="stop-thumb" alt="Museo Picasso">
+                <span class="me-auto">Museo Picasso</span>
+                <input type="date" class="form-control form-control-sm" style="max-width:135px;" value="2026-06-16">
+                <input type="time" class="form-control form-control-sm" style="max-width:100px;" value="10:00">
+                <button class="btn btn-sm btn-outline-secondary" type="button"><i class="fa-solid fa-xmark"></i></button>
+              </div>
+            </div>
+            <p class="text-secondary small mb-0">Añade lugares desde el modo manual y elige la fecha y hora en la que quieres visitarlos.</p>
+          </div>
         </div>
       </div>
     </div>
 
     <!-- Plan de ejemplo -->
-    <h2 class="h5 mt-5 mb-3">Plan generado</h2>
+    <div class="d-flex align-items-center justify-content-between mt-5 mb-3">
+      <h2 class="h5 mb-0"><i class="fa-solid fa-suitcase-rolling me-2"></i>Plan generado</h2>
+      <span class="ai-pill"><span class="ai-hex"><i class="fa-solid fa-wand-magic-sparkles"></i></span>Generado con IA</span>
+    </div>
     <div class="card">
       <div class="card-body">
         <h3 class="h6">Día 1</h3>
-        <ul class="small mb-3">
-          <li>09:30 · Alcazaba de Málaga</li>
-          <li>12:00 · Teatro Romano</li>
-          <li>14:00 · Almuerzo local (sugerido por IA)</li>
+        <ul class="list-group list-group-flush mb-3">
+          <li class="list-group-item d-flex align-items-center gap-3">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Alcazaba_de_M%C3%A1laga_018.jpg?width=200" class="stop-thumb" alt="Alcazaba de Málaga">
+            <span><span class="text-secondary me-2">09:30</span>Alcazaba de Málaga</span>
+          </li>
+          <li class="list-group-item d-flex align-items-center gap-3">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A1laga_-_Teatro_Romano_y_Alcazaba_4.jpg?width=200" class="stop-thumb" alt="Teatro Romano">
+            <span><span class="text-secondary me-2">12:00</span>Teatro Romano</span>
+          </li>
+          <li class="list-group-item d-flex align-items-center gap-3">
+            <span class="icon-circle"><i class="fa-solid fa-utensils"></i></span>
+            <span><span class="text-secondary me-2">14:00</span>Almuerzo local <span class="text-secondary small">(sugerido por IA)</span></span>
+          </li>
         </ul>
         <h3 class="h6">Día 2</h3>
-        <ul class="small mb-3">
-          <li>10:00 · Museo Picasso</li>
-          <li>17:00 · Playa La Malagueta (sugerido por IA)</li>
+        <ul class="list-group list-group-flush mb-3">
+          <li class="list-group-item d-flex align-items-center gap-3">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Patio_del_Museo_Picasso_M%C3%A1laga_(2018).jpg?width=200" class="stop-thumb" alt="Museo Picasso">
+            <span><span class="text-secondary me-2">10:00</span>Museo Picasso</span>
+          </li>
+          <li class="list-group-item d-flex align-items-center gap-3">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/ES_M%C3%A1laga_1106_(54)_(17038922217).jpg?width=200" class="stop-thumb" alt="Playa La Malagueta">
+            <span><span class="text-secondary me-2">17:00</span>Playa La Malagueta <span class="text-secondary small">(sugerido por IA)</span></span>
+          </li>
         </ul>
         <div class="d-flex flex-wrap gap-2">
-          <button class="btn btn-sm btn-primary">Guardar plan</button>
-          <button class="btn btn-sm btn-outline-secondary">Regenerar</button>
-          <button class="btn btn-sm btn-outline-secondary">Exportar PDF</button>
+          <button class="btn btn-sm btn-primary"><i class="fa-solid fa-floppy-disk me-1"></i>Guardar plan</button>
+          <button class="btn btn-sm btn-outline-secondary"><i class="fa-solid fa-rotate me-1"></i>Regenerar</button>
+          <button class="btn btn-sm btn-outline-secondary"><i class="fa-solid fa-share-nodes me-1"></i>Compartir plan</button>
+          <button class="btn btn-sm btn-outline-secondary"><i class="fa-solid fa-file-pdf me-1"></i>Exportar PDF</button>
         </div>
+        <p class="text-secondary small mt-2 mb-0"><i class="fa-solid fa-circle-info me-1"></i>Al compartirlo, otros usuarios podrán verlo desde "Planes de viaje compartidos" en el inicio.</p>
       </div>
     </div>
   </main>
 
-  <footer class="container py-4 mt-5 border-top text-center text-secondary small">© MálagaIA · TFM</footer>
+  <footer class="container py-4 mt-5 border-top text-center text-secondary small">MálagaIA · TFM</footer>
 </body>
 </html>

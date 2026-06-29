@@ -33,3 +33,104 @@ body {
   color: #7a8a99;
   border-radius: .5rem;
 }
+
+/* Hero de portada */
+.hero {
+  position: relative;
+  min-height: 300px;
+  border-radius: .75rem;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(26, 60, 94, .15), rgba(26, 60, 94, .88));
+}
+.hero-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: 1.75rem;
+}
+
+/* Tarjetas con imagen */
+.card-media {
+  position: relative;
+}
+.card-media .thumb {
+  height: 168px;
+  object-fit: cover;
+}
+.cat-badge {
+  position: absolute;
+  top: .6rem;
+  left: .6rem;
+  background: rgba(26, 60, 94, .92);
+  color: #fff;
+  border-radius: 999px;
+  padding: .18rem .65rem;
+  font-size: .72rem;
+  font-weight: 600;
+}
+.star {
+  color: #f5b50a;
+}
+.icon-circle {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  border-radius: 50%;
+  background: #eaf0f6;
+  color: #1a3c5e;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Insignia hexagonal: contenido/itinerario generado por IA */
+.ai-hex {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  clip-path: polygon(25% 4%, 75% 4%, 100% 50%, 75% 96%, 25% 96%, 0% 50%);
+  background: linear-gradient(135deg, #2f6fed, #7b3fe4);
+  color: #fff;
+  font-size: .7rem;
+}
+.ai-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  background: #eef1fc;
+  color: #2f3b66;
+  border-radius: 999px;
+  padding: .15rem .7rem .15rem .15rem;
+  font-size: .78rem;
+  font-weight: 600;
+}
+.ai-pill.on-dark {
+  background: rgba(255, 255, 255, .15);
+  color: #fff;
+}
+
+/* Tarjetas de planes compartidos con foto de portada */
+.plan-card .card-media .thumb {
+  height: 150px;
+  object-fit: cover;
+}
+.stop-thumb {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: .5rem;
+  flex: 0 0 56px;
+}

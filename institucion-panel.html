@@ -12,14 +12,16 @@
 
   <header class="app-navbar text-white py-2">
     <div class="container d-flex align-items-center gap-3">
-      <a href="index.html" class="navbar-brand text-white fw-bold mb-0">MálagaIA</a>
+      <a href="institucion-panel.html" class="navbar-brand text-white fw-bold mb-0">
+        <i class="fa-solid fa-location-dot me-1"></i>MálagaIA
+      </a>
       <nav class="nav me-auto">
-        <a class="nav-link text-white" href="institucion-panel.html">Panel</a>
-        <a class="nav-link text-white-50" href="institucion-sitio.html">Nuevo sitio</a>
-        <a class="nav-link text-white-50" href="institucion-perfil.html">Perfil</a>
+        <a class="nav-link text-white" href="institucion-panel.html"><i class="fa-solid fa-gauge-high me-1"></i>Panel</a>
+        <a class="nav-link text-white-50" href="institucion-sitio.html"><i class="fa-solid fa-plus me-1"></i>Nuevo sitio</a>
+        <a class="nav-link text-white-50" href="institucion-perfil.html"><i class="fa-solid fa-user me-1"></i>Perfil</a>
       </nav>
       <span class="small text-white-50 d-none d-sm-inline me-2">Museo de Málaga</span>
-      <a href="index.html" class="btn btn-sm btn-outline-light">Salir</a>
+      <a href="inicio-anonimo.html" class="btn btn-sm btn-outline-light"><i class="fa-solid fa-right-from-bracket me-1"></i>Salir</a>
     </div>
   </header>
 
@@ -48,7 +50,7 @@
       <h2 class="h5 mb-0">Mis sitios</h2>
       <a href="institucion-sitio.html" class="btn btn-sm btn-primary">Nuevo sitio</a>
     </div>
-    <div class="table-responsive mb-5">
+    <div class="table-responsive">
       <table class="table align-middle">
         <thead>
           <tr><th>Sitio</th><th>Tipo</th><th>Estado</th><th>Valoración</th><th>Idiomas</th><th></th></tr>
@@ -60,7 +62,7 @@
             <td><span class="badge text-bg-success">Publicado</span></td>
             <td>4,7 ★</td>
             <td class="text-secondary small">ES · EN · TR</td>
-            <td><a href="institucion-sitio.html" class="btn btn-sm btn-outline-secondary">Editar</a></td>
+            <td><a href="institucion-sitio-editar.html" class="btn btn-sm btn-outline-secondary">Editar</a></td>
           </tr>
           <tr>
             <td>Sala Contemporánea</td>
@@ -68,7 +70,7 @@
             <td><span class="badge text-bg-success">Publicado</span></td>
             <td>4,5 ★</td>
             <td class="text-secondary small">ES · EN</td>
-            <td><a href="institucion-sitio.html" class="btn btn-sm btn-outline-secondary">Editar</a></td>
+            <td><a href="institucion-sitio-editar.html" class="btn btn-sm btn-outline-secondary">Editar</a></td>
           </tr>
           <tr>
             <td>Jardín Arqueológico</td>
@@ -76,18 +78,28 @@
             <td><span class="badge text-bg-light text-dark border">Borrador</span></td>
             <td class="text-secondary">—</td>
             <td class="text-secondary small">—</td>
-            <td><a href="institucion-sitio.html" class="btn btn-sm btn-outline-secondary">Editar</a></td>
+            <td><a href="institucion-sitio-editar.html" class="btn btn-sm btn-outline-secondary">Editar</a></td>
           </tr>
         </tbody>
       </table>
     </div>
+    <nav aria-label="Paginación de mis sitios" class="mb-5">
+      <ul class="pagination pagination-sm justify-content-center mb-0">
+        <li class="page-item disabled"><a class="page-link" href="#"><i class="fa-solid fa-angle-left"></i></a></li>
+        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+        <li class="page-item"><a class="page-link" href="#">2</a></li>
+        <li class="page-item"><a class="page-link" href="#">3</a></li>
+        <li class="page-item"><a class="page-link" href="#"><i class="fa-solid fa-angle-right"></i></a></li>
+      </ul>
+    </nav>
 
-    <!-- Cola de contenido IA -->
-    <h2 class="h5 mb-3">Contenido IA pendiente de revisión</h2>
+    <!-- Estado de traducciones -->
+    <h2 class="h5 mb-1">Estado de las traducciones</h2>
+    <p class="text-secondary small mb-3"><i class="fa-solid fa-circle-info me-1"></i>Tu descripción en español ya quedó aprobada al crear o editar el sitio. Esta lista muestra el estado de las traducciones que la IA genera y que revisa el editor de cada idioma antes de publicarlas.</p>
     <div class="table-responsive">
       <table class="table align-middle">
         <thead>
-          <tr><th>Sitio</th><th>Contenido</th><th>Idioma</th><th>Calidad</th><th>Estado</th></tr>
+          <tr><th>Sitio</th><th>Contenido</th><th>Idioma</th><th>Calidad</th><th>Revisión del editor</th></tr>
         </thead>
         <tbody>
           <tr>
@@ -95,28 +107,55 @@
             <td>Descripción general</td>
             <td>TR</td>
             <td>0,94</td>
-            <td><span class="badge text-bg-success">Listo para revisar</span></td>
+            <td>
+              <span class="badge text-bg-success">Aprobado</span>
+              <div class="text-secondary small mt-1">Sin cambios · Editor TR · 18 jun 2026</div>
+            </td>
           </tr>
           <tr>
             <td>Sala Contemporánea</td>
             <td>Descripción de sala</td>
             <td>TR</td>
             <td>0,88</td>
-            <td><span class="badge text-bg-success">Listo para revisar</span></td>
+            <td>
+              <span class="badge text-bg-info text-dark">Aprobado con corrección</span>
+              <div class="text-secondary small mt-1">Editor TR corrigió la frase introductoria · 17 jun 2026</div>
+            </td>
+          </tr>
+          <tr>
+            <td>Museo de Málaga</td>
+            <td>Horario y servicios</td>
+            <td>EN</td>
+            <td>0,82</td>
+            <td>
+              <span class="badge text-bg-danger">Rechazado</span>
+              <div class="text-secondary small mt-1">Editor EN: falta el dato del precio · regenerando con IA · 16 jun 2026</div>
+            </td>
           </tr>
           <tr>
             <td>Jardín Arqueológico</td>
             <td>Descripción de espacio</td>
-            <td>ES</td>
+            <td>DE</td>
             <td>0,71</td>
-            <td><span class="badge text-bg-light text-dark border">Revisar</span></td>
+            <td>
+              <span class="badge text-bg-light text-dark border">Pendiente del editor</span>
+              <div class="text-secondary small mt-1">En cola de revisión</div>
+            </td>
           </tr>
         </tbody>
       </table>
     </div>
-    <p class="text-secondary small">Contenido generado con IA (API Gemini). La calidad ≥ 0,70 puede aprobarse.</p>
+    <nav aria-label="Paginación de traducciones" class="mb-3">
+      <ul class="pagination pagination-sm justify-content-center mb-0">
+        <li class="page-item disabled"><a class="page-link" href="#"><i class="fa-solid fa-angle-left"></i></a></li>
+        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+        <li class="page-item"><a class="page-link" href="#">2</a></li>
+        <li class="page-item"><a class="page-link" href="#"><i class="fa-solid fa-angle-right"></i></a></li>
+      </ul>
+    </nav>
+    <p class="text-secondary small">Traducciones generadas con IA (API Gemini) y revisadas por el editor de cada idioma.</p>
   </main>
 
-  <footer class="container py-4 mt-5 border-top text-center text-secondary small">© MálagaIA · TFM</footer>
+  <footer class="container py-4 mt-5 border-top text-center text-secondary small">MálagaIA · TFM</footer>
 </body>
 </html>
