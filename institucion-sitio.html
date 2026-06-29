@@ -11,14 +11,16 @@
 <body>
 
   <header class="app-navbar text-white py-2">
-    <div class="container d-flex align-items-center gap-3">
-      <a href="index.html" class="navbar-brand text-white fw-bold mb-0">MálagaIA</a>
-      <nav class="nav me-auto">
-        <a class="nav-link text-white-50" href="institucion-panel.html">Panel</a>
-        <a class="nav-link text-white" href="institucion-sitio.html">Nuevo sitio</a>
-        <a class="nav-link text-white-50" href="institucion-perfil.html">Perfil</a>
+    <div class="container d-flex align-items-center gap-2 gap-lg-3 flex-nowrap">
+      <a href="institucion-panel.html" class="navbar-brand text-white fw-bold mb-0 flex-shrink-0">
+        <i class="fa-solid fa-location-dot me-1"></i>MálagaIA
+      </a>
+      <nav class="nav me-auto flex-nowrap text-nowrap overflow-hidden">
+        <a class="nav-link text-white-50" href="institucion-panel.html"><i class="fa-solid fa-gauge-high me-1"></i>Panel</a>
+        <a class="nav-link text-white" href="institucion-sitio.html"><i class="fa-solid fa-plus me-1"></i>Nuevo sitio</a>
+        <a class="nav-link text-white-50" href="institucion-perfil.html"><i class="fa-solid fa-user me-1"></i>Perfil</a>
       </nav>
-      <a href="index.html" class="btn btn-sm btn-outline-light">Salir</a>
+      <a href="inicio-anonimo.html" class="btn btn-sm btn-outline-light flex-shrink-0"><i class="fa-solid fa-right-from-bracket me-1"></i>Salir</a>
     </div>
   </header>
 
@@ -52,8 +54,11 @@
           </select>
         </div>
         <div class="col-12">
-          <label class="form-label">Descripción breve</label>
-          <textarea class="form-control" rows="2" placeholder="2-3 frases que describan el sitio..."></textarea>
+          <div class="d-flex justify-content-between align-items-center mb-1">
+            <label class="form-label mb-0">Descripción breve</label>
+            <button class="btn btn-sm btn-outline-secondary" type="button"><span class="ai-hex me-2"><i class="fa-solid fa-wand-magic-sparkles"></i></span>Generar con IA</button>
+          </div>
+          <textarea class="form-control" rows="2" placeholder="2-3 frases que describan el sitio... o genera la descripción con IA a partir del nombre y el tipo de sitio."></textarea>
         </div>
       </div>
 
@@ -109,6 +114,6 @@
     </form>
   </main>
 
-  <footer class="container py-4 mt-5 border-top text-center text-secondary small">© MálagaIA · TFM</footer>
+  <footer class="container py-4 mt-5 border-top text-center text-secondary small">MálagaIA · TFM</footer>
 </body>
 </html>

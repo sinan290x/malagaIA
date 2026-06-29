@@ -12,70 +12,93 @@
 
   <header class="app-navbar text-white py-2">
     <div class="container d-flex align-items-center gap-3">
-      <a href="index.html" class="navbar-brand text-white fw-bold mb-0">MálagaIA</a>
+      <a href="inicio-usuario.html" class="navbar-brand text-white fw-bold mb-0">
+        <i class="fa-solid fa-location-dot me-1"></i>MálagaIA
+      </a>
       <nav class="nav me-auto">
-        <a class="nav-link text-white" href="inicio-usuario.html">Inicio</a>
-        <a class="nav-link text-white-50" href="descubrir.html">Descubrir</a>
-        <a class="nav-link text-white-50" href="planificar.html">Planificar</a>
-        <a class="nav-link text-white-50" href="perfil.html">Perfil</a>
+        <a class="nav-link text-white" href="inicio-usuario.html"><i class="fa-solid fa-house me-1"></i>Inicio</a>
+        <a class="nav-link text-white-50" href="descubrir.html"><i class="fa-solid fa-compass me-1"></i>Descubrir</a>
+        <a class="nav-link text-white-50" href="planificar.html"><i class="fa-solid fa-route me-1"></i>Planificar</a>
+        <a class="nav-link text-white-50" href="perfil.html"><i class="fa-solid fa-user me-1"></i>Perfil</a>
       </nav>
+      <span class="small text-white-50 d-none d-sm-inline me-2"><i class="fa-solid fa-language me-1"></i>ES · TR · EN · DE</span>
       <span class="small text-white-50 d-none d-sm-inline me-2">María G.</span>
-      <a href="inicio-anonimo.html" class="btn btn-sm btn-outline-light">Salir</a>
+      <a href="inicio-anonimo.html" class="btn btn-sm btn-outline-light"><i class="fa-solid fa-right-from-bracket me-1"></i>Salir</a>
     </div>
   </header>
 
   <main class="container py-4">
-    <h1 class="h3 page-title mb-1">Hola, María</h1>
-    <p class="text-secondary mb-4">Recomendaciones generadas por IA según tu perfil. <span class="text-secondary">[UC-07]</span></p>
 
-    <!-- Buscador -->
-    <div class="row g-2 mb-4">
-      <div class="col-sm">
-        <input type="text" class="form-control" placeholder="¿Qué quieres descubrir hoy?">
+    <!-- Hero con imagen (UC-07) -->
+    <section class="hero mb-5" style="background-image:url('https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A1laga_desde_Gibralfaro.jpg?width=1200');">
+      <div class="hero-content">
+        <span class="ai-pill on-dark mb-2"><span class="ai-hex"><i class="fa-solid fa-wand-magic-sparkles"></i></span>Recomendaciones generadas con IA</span>
+        <h1 class="h2 fw-bold mb-1">Hola, María</h1>
+        <p class="mb-3 text-white-50">Esto es lo que la IA ha preparado para ti según tu perfil. <span class="text-white-50">[UC-07]</span></p>
+        <div class="row g-2">
+          <div class="col-sm">
+            <div class="input-group">
+              <span class="input-group-text bg-white border-0"><i class="fa-solid fa-magnifying-glass text-secondary"></i></span>
+              <input type="text" class="form-control border-0" placeholder="¿Qué quieres descubrir hoy?">
+            </div>
+          </div>
+          <div class="col-sm-auto">
+            <a href="descubrir.html" class="btn btn-primary w-100"><i class="fa-solid fa-compass me-1"></i>Explorar</a>
+          </div>
+        </div>
       </div>
-      <div class="col-sm-auto">
-        <a href="descubrir.html" class="btn btn-primary w-100">Explorar</a>
-      </div>
-    </div>
+    </section>
 
     <!-- Perfil de intereses -->
-    <p class="text-secondary small mb-4">Tu perfil IA: Cultura 78% · Arte 71% · Gastronomía 62%</p>
+    <p class="text-secondary small mb-4"><i class="fa-solid fa-chart-pie me-1"></i>Tu perfil IA: Cultura 78% · Arte 71% · Gastronomía 62%</p>
 
     <!-- Recomendaciones -->
-    <h2 class="h5 mb-3">Recomendado para ti</h2>
+    <h2 class="h5 mb-3"><i class="fa-solid fa-star star me-2"></i>Recomendado para ti</h2>
     <div class="row g-3 mb-4">
       <div class="col-md-4">
         <div class="card h-100">
+          <div class="card-media">
+            <span class="cat-badge"><i class="fa-solid fa-landmark me-1"></i>Monumento</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Alcazaba_de_M%C3%A1laga_018.jpg?width=600" class="card-img-top thumb" alt="Alcazaba de Málaga">
+          </div>
           <div class="card-body">
             <h3 class="h6">Alcazaba de Málaga</h3>
-            <p class="small text-secondary mb-2">Monumento · 4,9 ★ · afinidad 94%</p>
-            <a href="detalle-alcazaba.html" class="btn btn-sm btn-outline-secondary">Ver detalle</a>
+            <p class="small text-secondary mb-2"><span class="star"><i class="fa-solid fa-star"></i></span> 4,9 · afinidad 94%</p>
+            <a href="detalle-alcazaba.html" class="btn btn-sm btn-outline-secondary"><i class="fa-solid fa-circle-info me-1"></i>Ver detalle</a>
           </div>
         </div>
       </div>
       <div class="col-md-4">
         <div class="card h-100">
+          <div class="card-media">
+            <span class="cat-badge"><i class="fa-solid fa-palette me-1"></i>Museo</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Patio_del_Museo_Picasso_M%C3%A1laga_(2018).jpg?width=600" class="card-img-top thumb" alt="Museo Picasso">
+          </div>
           <div class="card-body">
             <h3 class="h6">Museo Picasso</h3>
-            <p class="small text-secondary mb-2">Museo · 4,8 ★ · afinidad 91%</p>
-            <a href="detalle-alcazaba.html" class="btn btn-sm btn-outline-secondary">Ver detalle</a>
+            <p class="small text-secondary mb-2"><span class="star"><i class="fa-solid fa-star"></i></span> 4,8 · afinidad 91%</p>
+            <a href="detalle-alcazaba.html" class="btn btn-sm btn-outline-secondary"><i class="fa-solid fa-circle-info me-1"></i>Ver detalle</a>
           </div>
         </div>
       </div>
       <div class="col-md-4">
         <div class="card h-100">
+          <div class="card-media">
+            <span class="cat-badge"><i class="fa-solid fa-umbrella-beach me-1"></i>Playa</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/ES_M%C3%A1laga_1106_(54)_(17038922217).jpg?width=600" class="card-img-top thumb" alt="Playa La Malagueta">
+          </div>
           <div class="card-body">
             <h3 class="h6">Playa La Malagueta</h3>
-            <p class="small text-secondary mb-2">Playa · 4,6 ★ · afinidad 88%</p>
-            <a href="playa-malagueta.html" class="btn btn-sm btn-outline-secondary">Ver detalle</a>
+            <p class="small text-secondary mb-2"><span class="star"><i class="fa-solid fa-star"></i></span> 4,6 · afinidad 88%</p>
+            <a href="playa-malagueta.html" class="btn btn-sm btn-outline-secondary"><i class="fa-solid fa-circle-info me-1"></i>Ver detalle</a>
           </div>
         </div>
       </div>
     </div>
 
-    <a href="planificar.html" class="btn btn-primary">Crear un plan de viaje</a>
+    <a href="planificar.html" class="btn btn-primary"><i class="fa-solid fa-route me-1"></i>Crear un plan de viaje</a>
   </main>
 
-  <footer class="container py-4 mt-5 border-top text-center text-secondary small">© MálagaIA · TFM</footer>
+  <footer class="container py-4 mt-5 border-top text-center text-secondary small">MálagaIA · TFM</footer>
 </body>
 </html>

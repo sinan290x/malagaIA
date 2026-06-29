@@ -12,12 +12,15 @@
 
   <header class="app-navbar text-white py-2">
     <div class="container d-flex align-items-center gap-3">
-      <a href="index.html" class="navbar-brand text-white fw-bold mb-0">MálagaIA</a>
+      <a href="inicio-anonimo.html" class="navbar-brand text-white fw-bold mb-0">
+        <i class="fa-solid fa-location-dot me-1"></i>MálagaIA
+      </a>
       <nav class="nav me-auto">
-        <a class="nav-link text-white-50" href="inicio-anonimo.html">Inicio</a>
-        <a class="nav-link text-white" href="descubrir.html">Descubrir</a>
+        <a class="nav-link text-white-50" href="inicio-anonimo.html"><i class="fa-solid fa-house me-1"></i>Inicio</a>
+        <a class="nav-link text-white" href="descubrir.html"><i class="fa-solid fa-compass me-1"></i>Descubrir</a>
       </nav>
-      <a href="login.html" class="btn btn-sm btn-outline-light">Acceder</a>
+      <span class="small text-white-50 d-none d-sm-inline me-2"><i class="fa-solid fa-language me-1"></i>ES · TR · EN · DE</span>
+      <a href="login.html" class="btn btn-sm btn-outline-light"><i class="fa-solid fa-right-to-bracket me-1"></i>Acceder</a>
     </div>
   </header>
 
@@ -40,7 +43,6 @@
       <span class="badge text-bg-light text-dark border">Playas</span>
       <span class="badge text-bg-light text-dark border">Museos</span>
       <span class="badge text-bg-light text-dark border">Gastronomía</span>
-      <span class="badge text-bg-light text-dark border">Rutas</span>
     </div>
 
     <div class="row g-4">
@@ -76,8 +78,39 @@
         </div>
       </div>
     </div>
+
+    <!-- Planes de viaje compartidos (RF-009 / RF-012) -->
+    <h2 class="h5 mt-5 mb-3">Planes de viaje compartidos por otros usuarios registrados</h2>
+    <p class="text-secondary small mb-3">Planes públicos creados por la comunidad; puedes verlos y valorarlos sin registrarte.</p>
+    <div class="row g-3 mb-4">
+      <div class="col-md-6">
+        <a href="plan-malaga-cultural.html" class="card h-100 plan-card text-decoration-none text-reset">
+          <div class="card-media">
+            <span class="cat-badge"><i class="fa-solid fa-landmark me-1"></i>Cultural · 2 días</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Alcazaba_de_M%C3%A1laga_018.jpg?width=600" class="card-img-top thumb" alt="Itinerario Málaga Cultural en 2 días">
+          </div>
+          <div class="card-body">
+            <span class="ai-pill mb-2"><span class="ai-hex"><i class="fa-solid fa-wand-magic-sparkles"></i></span>Generado con IA</span>
+            <h3 class="h6 mb-1">Málaga Cultural en 2 días</h3>
+            <p class="small text-secondary mb-0">por María G. · 8 paradas · 4,8 ★</p>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-6">
+        <a href="#" class="card h-100 plan-card text-decoration-none text-reset">
+          <div class="card-media">
+            <span class="cat-badge"><i class="fa-solid fa-utensils me-1"></i>Gastronomía · 1 día</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Espetos_de_sardinas_(1435081938).jpg?width=600" class="card-img-top thumb" alt="Itinerario Sabores de Málaga en 1 día">
+          </div>
+          <div class="card-body">
+            <h3 class="h6 mb-1">Sabores de Málaga en 1 día</h3>
+            <p class="small text-secondary mb-0">por Carlos R. · 5 paradas · 4,6 ★</p>
+          </div>
+        </a>
+      </div>
+    </div>
   </main>
 
-  <footer class="container py-4 mt-5 border-top text-center text-secondary small">© MálagaIA · TFM</footer>
+  <footer class="container py-4 mt-5 border-top text-center text-secondary small">MálagaIA · TFM</footer>
 </body>
 </html>

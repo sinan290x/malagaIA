@@ -12,12 +12,14 @@
 
   <header class="app-navbar text-white py-2">
     <div class="container d-flex align-items-center gap-3">
-      <a href="index.html" class="navbar-brand text-white fw-bold mb-0">MálagaIA</a>
+      <a href="editor-panel.html" class="navbar-brand text-white fw-bold mb-0">
+        <i class="fa-solid fa-location-dot me-1"></i>MálagaIA
+      </a>
       <nav class="nav me-auto">
-        <a class="nav-link text-white" href="editor-panel.html">Revisión</a>
+        <a class="nav-link text-white" href="editor-panel.html"><i class="fa-solid fa-clipboard-check me-1"></i>Revisión</a>
       </nav>
-      <span class="small text-white-50">Editor · Turco (TR)</span>
-      <a href="index.html" class="btn btn-sm btn-outline-light">Salir</a>
+      <span class="small text-white-50 me-2"><i class="fa-solid fa-language me-1"></i>Editor · Turco (TR)</span>
+      <a href="inicio-anonimo.html" class="btn btn-sm btn-outline-light"><i class="fa-solid fa-right-from-bracket me-1"></i>Salir</a>
     </div>
   </header>
 
@@ -26,7 +28,7 @@
     <p class="text-secondary mb-4">Contenido generado por IA (API Gemini) pendiente de revisión. <span class="text-secondary">[UC-22 · UC-23 · UC-24]</span></p>
 
     <h2 class="h5 mb-3">Cola de revisión (TR)</h2>
-    <div class="table-responsive mb-4">
+    <div class="table-responsive">
       <table class="table align-middle">
         <thead>
           <tr><th>Sitio</th><th>Tipo</th><th>Calidad</th><th>Estado</th><th class="text-end">Acción</th></tr>
@@ -38,43 +40,134 @@
             <td class="text-end"><a href="#revisar" class="btn btn-sm btn-outline-secondary">Revisar</a></td>
           </tr>
           <tr>
-            <td>Caminito del Rey</td><td>Consejos</td><td>0,93</td>
-            <td><span class="badge text-bg-warning">Pendiente</span></td>
-            <td class="text-end"><a href="#revisar" class="btn btn-sm btn-outline-secondary">Revisar</a></td>
-          </tr>
-          <tr>
             <td>Playa La Malagueta</td><td>Descripción</td><td>0,96</td>
             <td><span class="badge text-bg-warning">Pendiente</span></td>
             <td class="text-end"><a href="#revisar" class="btn btn-sm btn-outline-secondary">Revisar</a></td>
           </tr>
+          <tr>
+            <td>Málaga Cultural en 2 días</td><td>Plan de viaje</td><td>0,90</td>
+            <td><span class="badge text-bg-warning">Pendiente</span></td>
+            <td class="text-end"><a href="#revisar-plan" class="btn btn-sm btn-outline-secondary">Revisar</a></td>
+          </tr>
         </tbody>
       </table>
     </div>
+    <nav aria-label="Paginación de la cola de revisión" class="mb-4">
+      <ul class="pagination pagination-sm justify-content-center mb-0">
+        <li class="page-item disabled"><a class="page-link" href="#"><i class="fa-solid fa-angle-left"></i></a></li>
+        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+        <li class="page-item"><a class="page-link" href="#">2</a></li>
+        <li class="page-item"><a class="page-link" href="#">3</a></li>
+        <li class="page-item"><a class="page-link" href="#"><i class="fa-solid fa-angle-right"></i></a></li>
+      </ul>
+    </nav>
 
     <h2 class="h5 mb-3" id="revisar">Revisar contenido</h2>
     <div class="card mb-4">
       <div class="card-body">
-        <p class="mb-2"><strong>Alcazaba de Málaga</strong> · Descripción · Idioma TR · Calidad 0,88</p>
-        <label class="form-label">Texto generado por IA (API Gemini)</label>
-        <textarea class="form-control mb-3" rows="4">Málaga Alcazabası, 11. yüzyılda inşa edilmiş tarihi bir kaledir. Endülüs mimarisinin önemli örneklerinden biri olarak kabul edilir ve bugün şehrin en çok ziyaret edilen anıtlarından biridir.</textarea>
-        <label class="form-label">Corrección o nota (opcional)</label>
-        <textarea class="form-control mb-3" rows="2" placeholder="Escribe tu versión corregida..."></textarea>
+        <div class="d-flex justify-content-between align-items-start mb-3">
+          <p class="mb-0"><strong>Alcazaba de Málaga</strong> · Descripción · Calidad 0,88</p>
+          <span class="ai-pill"><span class="ai-hex"><i class="fa-solid fa-wand-magic-sparkles"></i></span>Traducción IA</span>
+        </div>
+
+        <div class="row g-3 mb-3">
+          <!-- Original en español -->
+          <div class="col-md-6">
+            <label class="form-label"><i class="fa-solid fa-flag me-1"></i>Original · Español</label>
+            <textarea class="form-control" rows="5" readonly>Fortificación palaciega de época musulmana construida en el siglo XI, uno de los monumentos más emblemáticos de Málaga.</textarea>
+            <p class="text-secondary small mt-1 mb-0">Contenido ya aprobado por la institución; no editable aquí.</p>
+          </div>
+
+          <!-- Traducción IA en turco -->
+          <div class="col-md-6">
+            <label class="form-label"><i class="fa-solid fa-language me-1"></i>Traducción generada por IA · Turco (TR)</label>
+            <textarea class="form-control" rows="5">Málaga Alcazabası, 11. yüzyılda inşa edilmiş tarihi bir kaledir. Endülüs mimarisinin önemli örneklerinden biri olarak kabul edilir ve bugün şehrin en çok ziyaret edilen anıtlarından biridir.</textarea>
+            <p class="text-secondary small mt-1 mb-0">Edita aquí si la traducción necesita una corrección.</p>
+          </div>
+        </div>
+
+        <label class="form-label">Nota para la institución (opcional)</label>
+        <textarea class="form-control mb-3" rows="2" placeholder="Ej: motivo del rechazo o detalle de la corrección..."></textarea>
+
         <div class="d-flex flex-wrap gap-2">
-          <button class="btn btn-primary" type="button">Aprobar y publicar</button>
-          <button class="btn btn-outline-secondary" type="button">Aprobar con corrección</button>
-          <button class="btn btn-outline-danger" type="button">Rechazar</button>
+          <button class="btn btn-primary" type="button"><i class="fa-solid fa-check me-1"></i>Aprobar y publicar</button>
+          <button class="btn btn-outline-secondary" type="button"><i class="fa-solid fa-pen me-1"></i>Aprobar con corrección</button>
+          <button class="btn btn-outline-danger" type="button"><i class="fa-solid fa-xmark me-1"></i>Rechazar</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card mb-4" id="revisar-plan">
+      <div class="card-body">
+        <div class="d-flex justify-content-between align-items-start mb-3">
+          <p class="mb-0"><strong><i class="fa-solid fa-route me-1"></i>Málaga Cultural en 2 días</strong> · Plan de viaje · Calidad 0,90</p>
+          <span class="ai-pill"><span class="ai-hex"><i class="fa-solid fa-wand-magic-sparkles"></i></span>Traducción IA</span>
+        </div>
+
+        <div class="row g-3 mb-3">
+          <!-- Original en español -->
+          <div class="col-md-6">
+            <label class="form-label"><i class="fa-solid fa-flag me-1"></i>Original · Español</label>
+            <textarea class="form-control" rows="12" readonly>Día 1 · Centro histórico y monumental
+09:30 Alcazaba de Málaga · 2 h · 3,50 €
+11:45 Teatro Romano · 30 min · Gratis
+12:30 Catedral de Málaga · 1 h · Gratis
+14:00 Almuerzo en el centro (sugerido por la autora) · 1,5 h
+
+Día 2 · Arte y mar
+10:00 Museo Picasso · 1,5 h · 12 €
+12:00 Centre Pompidou Málaga · 1 h · 7 €
+15:00 Mercado Central de Atarazanas · 45 min · Gratis
+17:30 Playa La Malagueta · tarde libre · Gratis</textarea>
+            <p class="text-secondary small mt-1 mb-0">Plan compartido por la usuaria; itinerario ya aprobado.</p>
+          </div>
+
+          <!-- Traducción IA en turco -->
+          <div class="col-md-6">
+            <label class="form-label"><i class="fa-solid fa-language me-1"></i>Traducción generada por IA · Turco (TR)</label>
+            <textarea class="form-control" rows="12">1. Gün · Tarihi ve anıtsal merkez
+09:30 Alcazaba · 2 sa · 3,50 €
+11:45 Roma Tiyatrosu · 30 dk · Ücretsiz
+12:30 Málaga Katedrali · 1 sa · Ücretsiz
+14:00 Merkezde öğle yemeği (yazar tarafından önerilir) · 1,5 sa
+
+2. Gün · Sanat ve deniz
+10:00 Picasso Müzesi · 1,5 sa · 12 €
+12:00 Centre Pompidou Málaga · 1 sa · 7 €
+15:00 Atarazanas Merkez Pazarı · 45 dk · Ücretsiz
+17:30 La Malagueta Plajı · serbest akşam · Ücretsiz</textarea>
+            <p class="text-secondary small mt-1 mb-0">Edita aquí si la traducción necesita una corrección.</p>
+          </div>
+        </div>
+
+        <label class="form-label">Nota para la autora del plan (opcional)</label>
+        <textarea class="form-control mb-3" rows="2" placeholder="Ej: motivo del rechazo o detalle de la corrección..."></textarea>
+
+        <div class="d-flex flex-wrap gap-2">
+          <button class="btn btn-primary" type="button"><i class="fa-solid fa-check me-1"></i>Aprobar y publicar</button>
+          <button class="btn btn-outline-secondary" type="button"><i class="fa-solid fa-pen me-1"></i>Aprobar con corrección</button>
+          <button class="btn btn-outline-danger" type="button"><i class="fa-solid fa-xmark me-1"></i>Rechazar</button>
         </div>
       </div>
     </div>
 
     <h2 class="h5 mb-3">Historial reciente</h2>
-    <ul class="list-group mb-2">
+    <ul class="list-group mb-3">
       <li class="list-group-item d-flex justify-content-between align-items-center">Catedral · Descripción (TR)<span class="badge text-bg-secondary">Aprobado</span></li>
       <li class="list-group-item d-flex justify-content-between align-items-center">Museo Picasso · Historia (TR)<span class="badge text-bg-secondary">Corregido</span></li>
       <li class="list-group-item d-flex justify-content-between align-items-center">Gibralfaro · Descripción (TR)<span class="badge text-bg-secondary">Aprobado</span></li>
     </ul>
+    <nav aria-label="Paginación del historial reciente">
+      <ul class="pagination pagination-sm justify-content-center mb-0">
+        <li class="page-item disabled"><a class="page-link" href="#"><i class="fa-solid fa-angle-left"></i></a></li>
+        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+        <li class="page-item"><a class="page-link" href="#">2</a></li>
+        <li class="page-item"><a class="page-link" href="#">3</a></li>
+        <li class="page-item"><a class="page-link" href="#"><i class="fa-solid fa-angle-right"></i></a></li>
+      </ul>
+    </nav>
   </main>
 
-  <footer class="container py-4 mt-5 border-top text-center text-secondary small">© MálagaIA · TFM</footer>
+  <footer class="container py-4 mt-5 border-top text-center text-secondary small">MálagaIA · TFM</footer>
 </body>
 </html>

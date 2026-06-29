@@ -11,15 +11,29 @@
 <body>
 
   <header class="app-navbar text-white py-2">
-    <div class="container d-flex align-items-center">
-      <a href="index.html" class="navbar-brand text-white fw-bold mb-0 me-auto">MálagaIA</a>
-      <a href="login.html" class="nav-link text-white-50">Ya tengo cuenta</a>
+    <div class="container d-flex align-items-center" style="max-width: 560px;">
+      <a href="inicio-anonimo.html" class="navbar-brand text-white fw-bold mb-0 me-auto">
+        <i class="fa-solid fa-location-dot me-1"></i>MálagaIA
+      </a>
+      <a href="login.html" class="nav-link text-white-50"><i class="fa-solid fa-right-to-bracket me-1"></i>Ya tengo cuenta</a>
     </div>
   </header>
 
   <main class="container py-4" style="max-width: 560px;">
     <h1 class="h3 page-title mb-1">Crear cuenta</h1>
-    <p class="text-secondary mb-4">Paso 1 de 2 · Datos personales. <span class="text-secondary">[UC-34]</span></p>
+    <p class="text-secondary mb-3">Datos personales. <span class="text-secondary">[UC-34]</span></p>
+
+    <div class="d-flex align-items-center mb-4" style="max-width: 380px;">
+      <div class="d-flex align-items-center">
+        <span class="rounded-circle d-inline-flex align-items-center justify-content-center bg-primary text-white fw-semibold" style="width:28px;height:28px;font-size:.8rem;">1</span>
+        <span class="ms-2 small fw-semibold">Datos personales</span>
+      </div>
+      <div class="flex-grow-1 border-top mx-3"></div>
+      <div class="d-flex align-items-center">
+        <span class="rounded-circle d-inline-flex align-items-center justify-content-center bg-light text-secondary border fw-semibold" style="width:28px;height:28px;font-size:.8rem;">2</span>
+        <span class="ms-2 small text-secondary">Preferencias</span>
+      </div>
+    </div>
 
     <form action="preferencias.html">
       <div class="row g-3 mb-3">
@@ -72,6 +86,6 @@
     </form>
   </main>
 
-  <footer class="container py-4 mt-5 border-top text-center text-secondary small">© MálagaIA · TFM</footer>
+  <footer class="container py-4 mt-5 border-top text-center text-secondary small">MálagaIA · TFM</footer>
 </body>
 </html>
